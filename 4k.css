@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap');
+
+* { 
+   margin: 0; 
+   padding: 0; 
+   box-sizing: border-box; 
+}
+
+:root{
+  --text-color: black;
+  --background-color: #d6d0be;
+  --title-color: #0a0f11;
+}
+
+
+body.dark-mode {
+  --text-color: white;
+  --background-color: #2d2c2b;
+  --title-color: #dcaa45;
+}
+
+body{
+  min-height: 100vh;
+  font-family: "Bowlby One SC", Arial, sans-serif;
+  color: var(--text-color);
+  line-height: 1.55;
+  background-color: var(--background-color);
+}
+
+h1 {
+ color: var(--title-color)
+}
+
+
+img { 
+  max-width: 100%; 
+  display: block; 
+}
+
+.wrap { 
+  max-width: 1080px; 
+  margin: 0 auto; 
+  padding: 0 28px; 
+}
+
+section { 
+  margin-bottom: 72px; 
+}
+
+h1, h2 {
+  font-size: 1.45rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 26px;
+}
+
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 28px;
+  border-bottom: 1px solid #ececec;
+  background: #fff;
+}
+
+.nav-gauche ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  list-style: none;
+}
+
+.nav-gauche a {
+  text-decoration: none;
+  color: #2b2b2b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.nav-gauche a:hover,
+.nav-gauche a.actif { 
+  color: #d4a017; 
+}
+
+.logo-site img { 
+  width: 52px; 
+}
+
+/*INTRO — grande image du haut */
+
+
+.intro { 
+  margin-top: 34px; 
+}
+
+.doc-4keus img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* DÉCOUVREZ — 3 images côte à côte */
+
+.grille-découvrez {
+  display: flex;
+  gap: 30px;
+
+}
+
+.grille-découvrez figure {
+  flex: 1;
+  margin: 0;
+}
+
+.grille-découvrez img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.grille-découvrez figcaption {
+  color: #474747;
+  font-size: 0.92rem;
+}
+
+/* NOUS SOMMES 4KEUS — bannière large */
+
+.intro2 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.doc-4keus2 img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.intro2 .stext {
+  text-align: center;
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* LES MEMBRES — 4 portraits alignés */
+
+.les-membres {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.grille-membres {
+  display: flex;
+  gap: 22px;
+}
+
+.membre {
+  flex: 1;
+  text-align: center; 
+}
+
+.membre img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.membre h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+/* HISTOIRE / UNIVERS — 2 colonnes */
+
+.histoire {
+  display: flex;
+  gap: 44px;
+}
+
+.bloc {
+  flex: 1;
+}
+
+.bloc img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.bloc p { 
+  color: #474747; 
+  font-size: 0.92rem; 
+}
+
+.signature {
+  text-align: center;
+  font-style: italic;
+  color: #8a8a8a;
+  font-size: 0.9rem;
+  margin: 56px 0 72px;
+}
+
+
+/* PAGE 2 — Discographie */
+
+.page-titre { 
+  margin-top: 56px; 
+}
+
+
+.page-titre p { 
+  color: #6b6b6b; 
+  margin-bottom: 52px; 
+}
+
+.album {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  border-bottom: 1px solid #ececec;
+  padding: 22px 0;
+}
+
+.album h2 { 
+  font-size: 1.1rem; 
+  margin-bottom: 6px; 
+}
+
+.album .annee { 
+  color: #d4a017; 
+  font-weight: 700; 
+  font-size: 0.9rem; 
+}
+
+.album p { 
+  color: #5a5a5a; 
+  font-size: 0.9rem; 
+  max-width: 500px; 
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid #ececec;
+  padding: 30px 0;
+  text-align: center;
+  color: #8a8a8a;
+  font-size: 0.82rem;
+}
+
+footer a { 
+  color: #d4a017; 
+  text-decoration: none; 
+}
+
+
+/* Menu Tab */
+
+.tabs {
+  margin-bottom: 30px;
+}
+
+.tabs-boutons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tabs-boutons button {
+  padding: 10px 14px;
+  border: 1px solid #2b2b2b;
+  background: #ffffff;
+  color: #111111;
+  cursor: pointer;
+}
+
+.tabs-boutons button:hover {
+  background: #d4a017;
+  color: #ffffff;
+}
+
+#Onglet1,
+#Onglet2,
+#Onglet3 {
+  padding: 15px;
+  border: 1px solid #ececec;
+}
+

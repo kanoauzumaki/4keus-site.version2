@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>4KEUS-Discographie</title>
+    <link rel="stylesheet" href="4k.css" />
+  </head>
+
+  <body>
+    <button id="toggle-dark-mode">Activer le dark mode</button>
+
+    <header class="site-header">
+      <nav class="nav-gauche">
+        <ul>
+          <li><a href="4k.html">Accueil</a></li>
+          <li><a href="index.html" class="actif">Discographie</a></li>
+        </ul>
+      </nav>
+      <div class="logo-site">
+        <img src="logo site.png" alt="logo 4KEUS" />
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="page-titre">
+        <h1>Discographie</h1>
+        <p>Les projets du groupe,du plus ancien au plus récent.</p>
+      </section>
+
+      <section class="tabs">
+        <div class="tabs-boutons">
+          <button onclick="afficherOnglet1()">Contexte</button>
+          <button onclick="afficherOnglet2()">Évolution</button>
+          <button onclick="afficherOnglet3()">À retenir</button>
+        </div>
+
+        <div id="Onglet1">
+          <h2>Contexte</h2>
+          <p>
+            4keus s'est imposé avec un rap très proche du terrain, mêlant récits
+            du quotidien et mélodies.
+          </p>
+        </div>
+
+        <div id="Onglet2" style="display: none">
+          <h2>Évolution</h2>
+          <p>
+            Entre 2018 et 2020, le groupe passe d'un ton plus brut à une
+            écriture plus posée et introspective.
+          </p>
+        </div>
+
+        <div id="Onglet3" style="display: none">
+          <h2>à retenir</h2>
+          <p>
+            Trois projets majeurs en deux ans, avec vie d'artiste comme point
+            d'orgue.
+          </p>
+        </div>
+      </section>
+
+      <section class="liste-albums">
+        <article class="album">
+          <div>
+            <h2>le premier projet</h2>
+            <p>
+              Sorti en 2018,"La vie continue" retrace un univers entre
+              vécu,quartier et ambition
+            </p>
+          </div>
+          <span class="année">2018</span>
+        </article>
+
+        <article class="album">
+          <div>
+            <h2>Le projet suivant</h2>
+            <p>
+              Sorti en 2018 également, "Â coeur ouvert"met en avant une facette
+              plus personnelle de 4KEUS,entre doutes et relations
+            </p>
+          </div>
+          <span class="année">2018</span>
+        </article>
+
+        <article class="album">
+          <div>
+            <h2>Le dernier projet</h2>
+            <p>
+              Sorti en 2020, "Vie d'artiste"est leur album qui a connu le plus
+              grand succès et leur dernier projet,marquanr un véritable cap
+              après leurs expériences et les réalités du monde la musique, d'ou
+              son titre
+            </p>
+          </div>
+          <span class="année">2020</span>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p><a href="4k.html">Retour à l'accueil</a></p>
+      <p>© 2026 4KEUS — Tous droits réservés.</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
